@@ -18,6 +18,12 @@
 
 ```
 
+# best moves
+
+- [usual European rules (no peek, no blackjack / 1 draw on aces split, no hit on soft 17)](https://github.com/juliendubost/black-jack-resolver/blob/develop/tables/no_peek_no_bj_no_draw/best_moves.md)
+- [usual American rules (peeked, no blackjack / 1 draw on aces split, hit on soft 17)](https://github.com/juliendubost/black-jack-resolver/blob/develop/tables/peeked_hos_no_bj_no_draw/best_moves.md)
+
+
 # Description
 
 Black Jack resolver is a simple python app that compute and display expected values and best player move for each bank's start cards
